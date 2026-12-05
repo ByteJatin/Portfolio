@@ -34,7 +34,7 @@ These are my own Roblox games. Some I lead with a team, and others I build solo.
 
 | Project | My role |
 | --- | --- |
-| **[Life on Land](https://www.roblox.com/games/107404216832650/Life-on-Land)** | Owner & Lead Project Manager |
+| **[Life on Land](https://www.roblox.com/games/107404216832650/Life-on-Land)** (on hold) | Owner & Lead Project Manager |
 | **[Blades Knockout](https://www.roblox.com/games/71404096793115/Blades-Knockout)** | Owner & Lead Project Manager |
 | **[Clean the Object](https://www.roblox.com/games/78092808666668/Clean-the-Object)** | Owner & Solo Dev |
 | **[Launch a Ragdoll](https://www.roblox.com/games/87762225814450/Launch-a-Ragdoll)** | Owner & Producer |
